@@ -29,7 +29,9 @@
 
 ### 📈 GitHub Activity
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=JulixnS&theme=github-compact&bg_color=0d1117&color=58a6ff&line=1f6feb&point=e10600&area=true&hide_border=true&custom_title=Julian's%20Contribution%20Graph" width="100%" alt="activity graph"/>
+<p align="center">
+  <img src="https://ghchart.rshah.org/1f6feb/JulixnS" width="100%" alt="contribution heatmap"/>
+</p>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=JulixnS&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true" height="165" alt="GitHub stats"/>
