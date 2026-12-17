@@ -31,12 +31,12 @@
 
 | Project | Description |
 |---|---|
-| ✨ **[HackPSU 2025](https://github.com/anthonytast/HackPSU2025)** | A team hackathon app that turns natural-language prompts into live React components with Google Gemini. It has user accounts and projects saved in MongoDB. |
-| 🔢 **[MNIST Model](https://github.com/JulixnS/MNIST-Model)** | A feedforward neural network in PyTorch that classifies handwritten digits, with plots of training and test loss and accuracy. |
-| 💳 **[Credit Card Fraud Detection](https://github.com/JulixnS/credit-card-fraud-detection)** | A Random Forest fraud classifier that handles heavy class imbalance (0.17% fraud) with SMOTE. It reaches 83% recall and runs as a Streamlit app. |
-| 📈 **[Sentiment Standings](https://github.com/JulixnS/stock-news-app)** | A daily league table of stock-news sentiment. It scrapes Yahoo Finance headlines for AI, chip and cloud companies, scores them with FinBERT and ranks each ticker from bullish to bearish on a dashboard. |
-| 🛡️ **[TrackShield](https://github.com/JulixnS/TrackShield)** | A runtime defense against SlowTrack-style latency attacks on camera-based autonomous-driving perception. It hooks into the ByteTrack tracker and needs no extra neural network or retraining. |
 | 🛰️ **[Disaster Damage Evaluation](https://github.com/JulixnS/xview-project)** | Building damage assessment from satellite imagery (xView2), using Mask R-CNN segmentation and a Siamese pre/post-disaster model to classify damage levels. |
+| 🛡️ **[TrackShield](https://github.com/JulixnS/TrackShield)** | A runtime defense against SlowTrack-style latency attacks on camera-based autonomous-driving perception. It hooks into the ByteTrack tracker and needs no extra neural network or retraining. |
+| 📈 **[Sentiment Standings](https://github.com/JulixnS/stock-news-app)** | A daily league table of stock-news sentiment. It scrapes Yahoo Finance headlines for AI, chip and cloud companies, scores them with FinBERT and ranks each ticker from bullish to bearish on a dashboard. |
+| 💳 **[Credit Card Fraud Detection](https://github.com/JulixnS/credit-card-fraud-detection)** | A Random Forest fraud classifier that handles heavy class imbalance (0.17% fraud) with SMOTE. It reaches 83% recall and runs as a Streamlit app. |
+| 🔢 **[MNIST Model](https://github.com/JulixnS/MNIST-Model)** | A feedforward neural network in PyTorch that classifies handwritten digits, with plots of training and test loss and accuracy. |
+| ✨ **[HackPSU 2025](https://github.com/anthonytast/HackPSU2025)** | A team hackathon app that turns natural-language prompts into live React components with Google Gemini. It has user accounts and projects saved in MongoDB. |
 
 ### 📈 GitHub Activity
 
