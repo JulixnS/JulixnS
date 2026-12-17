@@ -30,7 +30,7 @@
 ### 📈 GitHub Activity
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JulixnS&theme=dracula" width="100%" alt="contribution activity"/>
+  <img src="https://ghchart.rshah.org/8957e5/JulixnS" width="100%" alt="contribution heatmap"/>
 </p>
 
 <p align="center">
