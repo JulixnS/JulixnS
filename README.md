@@ -14,10 +14,6 @@
 - 🌱 I'm currently learning **Data Engineering and Machine Learning**
 - 📫 How to reach me: **[julianvss12@gmail.com](mailto:julianvss12@gmail.com)**
 
-### 🤝 Connect with me
-
-<a href="https://github.com/JulixnS"><img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub"/></a>
-
 ### 🛠️ Languages and Tools
 
 <p>
