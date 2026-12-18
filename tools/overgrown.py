@@ -88,22 +88,24 @@ for _ in range(40):
     put(R.randint(0, H - 1), R.randint(0, W - 1), R.choice(".'`,*"), "leaf")
 
 # === SVG ===
-COLORS = {"vine": "#4b535d", "leaf": "#6e7681", "flower": "#d2a8ff"}
+COLORS = {"vine": "#363d46", "leaf": "#4d5560", "flower": "#8b6cc9"}
 fs = 11; cw, lh = fs * 0.6, fs * 1.15
 w, h = W * cw + 60, H * lh + 40
 esc = lambda t: t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
-def layer(cls, fill):
+def layer(cls, fill, extra=""):
     rows = []
     for y in range(H):
         rows.append("".join(cells[(y, x)][0] if cells.get((y, x), ("", ""))[1] == cls else " " for x in range(W)).rstrip())
     ts = "\n".join(f'<tspan x="30" y="{20 + fs + i * lh:.1f}">{esc(r)}</tspan>' for i, r in enumerate(rows) if r)
-    return f'<text fill="{fill}" xml:space="preserve">{ts}</text>'
+    return f'<text fill="{fill}" {extra} xml:space="preserve">{ts}</text>'
 print(f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w:.0f} {h:.0f}" width="{w:.0f}" height="{h:.0f}">
-<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="{w:.0f}" y2="0"><stop offset="0" stop-color="#e6edf3"/><stop offset="1" stop-color="#a371f7"/></linearGradient></defs>
+<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="{w:.0f}" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#e2d4ff"/><stop offset="1" stop-color="#c29bff"/></linearGradient>
+<filter id="glow" x="-5%" y="-20%" width="110%" height="140%"><feGaussianBlur stdDeviation="2.2" result="b"/><feFlood flood-color="#a371f7" flood-opacity="0.55"/><feComposite in2="b" operator="in"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
 <rect width="100%" height="100%" rx="10" fill="#0d1117"/>
 <g font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="{fs}" font-weight="bold">
 {layer("vine", COLORS["vine"])}
 {layer("leaf", COLORS["leaf"])}
 {layer("flower", COLORS["flower"])}
-{layer("name", "url(#g)")}
+{layer("name", "#0d1117", 'stroke="#0d1117" stroke-width="5" stroke-linejoin="round"')}
+<g filter="url(#glow)">{layer("name", "url(#g)")}</g>
 </g></svg>''')
