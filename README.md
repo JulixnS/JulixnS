@@ -1,4 +1,6 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:e10600&height=180&section=header&text=Hi,%20I'm%20Julian%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Engineering%20•%20Machine%20Learning%20•%20F1&descAlignY=58&descSize=16" width="100%"/>
+<p align="center">
+  <img src="./banner.svg" width="100%" alt="Julian S"/>
+</p>
 
 <p align="center">
   <a href="https://github.com/JulixnS"><img src="https://komarev.com/ghpvc/?username=JulixnS&color=1f6feb&style=flat-square&label=Profile+Views" alt="profile views"/></a>
