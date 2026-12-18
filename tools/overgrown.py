@@ -87,8 +87,29 @@ for _ in range(14):
 for _ in range(40):
     put(R.randint(0, H - 1), R.randint(0, W - 1), R.choice(".'`,*"), "leaf")
 
+# === Rockets & spacemen ===
+ROCKET = ["  /\\  ", " /  \\ ", " |()| ", " |  | ", "/|/\\|\\", " ^**^ "]
+ROCKET_R = ["   _    ", "==/ \\__ ", "*=|o ___>", "==\\_/   "]
+SPACEMAN = ["  .-.  ", " |[_]| ", " /| |\\ ", "  /'\\  "]
+SPACEMAN2 = [" .-. ", "(o_o)", "/|=|\\", " / \\ "]
+def sprite(art, y0, x0):
+    for y in range(y0 - 1, y0 + len(art) + 1):
+        for x in range(x0 - 1, x0 + max(map(len, art)) + 1):
+            if cells.get((y, x), ("", ""))[1] not in ("name", ""): del cells[(y, x)]
+    for dy, row in enumerate(art):
+        for dx, ch in enumerate(row):
+            if ch != " " and cells.get((y0 + dy, x0 + dx), ("", ""))[1] != "name":
+                cells[(y0 + dy, x0 + dx)] = (ch, "flame" if ch in "*^=" else "space")
+NB = TOP + len(name)
+sprite(ROCKET, 0, int(W * 0.30))
+sprite(ROCKET, NB, int(W * 0.83))
+sprite(ROCKET_R, NB + 2, int(W * 0.47))
+sprite(SPACEMAN, 1, int(W * 0.68))
+sprite(SPACEMAN2, NB + 2, int(W * 0.12))
+sprite(SPACEMAN, TOP + 7, int(W * 0.795))
+
 # === SVG ===
-COLORS = {"vine": "#363d46", "leaf": "#4d5560", "flower": "#8b6cc9"}
+COLORS = {"vine": "#363d46", "leaf": "#4d5560", "flower": "#8b6cc9", "space": "#b1bac4", "flame": "#f778ba"}
 fs = 11; cw, lh = fs * 0.6, fs * 1.15
 w, h = W * cw + 60, H * lh + 40
 esc = lambda t: t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
@@ -106,6 +127,8 @@ print(f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w:.0f} {h:.0f}" 
 {layer("vine", COLORS["vine"])}
 {layer("leaf", COLORS["leaf"])}
 {layer("flower", COLORS["flower"])}
+{layer("space", COLORS["space"])}
+{layer("flame", COLORS["flame"])}
 {layer("name", "#0d1117", 'stroke="#0d1117" stroke-width="6" stroke-linejoin="round"')}
 <g filter="url(#glow)">{layer("name", "url(#g)", 'stroke="url(#g)" stroke-width="0.7"')}</g>
 </g></svg>''')
