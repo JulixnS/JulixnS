@@ -41,7 +41,7 @@ def texture(grid):
             elif not dn: s += "+"
             elif not lf: s += ":"
             elif not rt: s += "$"
-            else: s += ":" if (x + y) % 2 else " "
+            else: s += "$"
         out.append(s.rstrip())
     return out
 

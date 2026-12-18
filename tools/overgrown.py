@@ -106,6 +106,6 @@ print(f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w:.0f} {h:.0f}" 
 {layer("vine", COLORS["vine"])}
 {layer("leaf", COLORS["leaf"])}
 {layer("flower", COLORS["flower"])}
-{layer("name", "#0d1117", 'stroke="#0d1117" stroke-width="5" stroke-linejoin="round"')}
-<g filter="url(#glow)">{layer("name", "url(#g)")}</g>
+{layer("name", "#0d1117", 'stroke="#0d1117" stroke-width="6" stroke-linejoin="round"')}
+<g filter="url(#glow)">{layer("name", "url(#g)", 'stroke="url(#g)" stroke-width="0.7"')}</g>
 </g></svg>''')
